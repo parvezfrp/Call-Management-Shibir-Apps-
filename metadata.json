@@ -1,0 +1,6 @@
+{
+  "name": "Calling List Manager",
+  "description": "A modern, mobile-first web application for managing calling lists with Bengali text support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
